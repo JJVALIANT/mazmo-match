@@ -1,39 +1,38 @@
-# Política de privacidad — Mazmo Match
+# Privacidad — Mazmo Match
 
-*Última actualización: 21 de noviembre de 2026*
+Mazmo Match funciona por completo en tu navegador. No tiene servidores propios, cuentas, analíticas ni publicidad, y el autor no recibe ningún dato tuyo.
 
-Mazmo Match es una extensión independiente (no afiliada a Mazmo). Funciona únicamente en `mazmo.net`.
+## Qué lee la extensión
 
-## Qué hace con tus datos
+- **Tu sesión de mazmo.net.** Para consultar la API como lo haría la propia página. Se usa en el momento, solo para pedidos a `api.mazmo.net`, y **nunca se guarda ni se registra**.
+- **Tu checklist y el de las personas que ves en pantalla.** Se piden a `api.mazmo.net` para calcular el porcentaje de compatibilidad. Solo se piden los de usuarios que aparecen en la página que estás mirando.
+- **Respuestas de la API que la propia página ya recibe** (en Chrome/Edge), para reconocer qué usuarios hay en pantalla. No se guardan ni se envían a ningún lado.
 
-- Usa tu sesión de Mazmo para consultar la API del sitio (`api.mazmo.net`) y leer los checklists que tu cuenta ya tiene permiso de ver. Con ellos calcula un porcentaje de compatibilidad con tu propio checklist.
-- Lee las respuestas JSON de esa API para saber qué usuarios aparecen en pantalla. No las modifica.
-- El token de sesión del sitio se envía únicamente a `api.mazmo.net`, el mismo servidor que ya lo recibe desde la página.
+## Qué guarda en tu navegador (`storage.local`)
 
-## Qué guarda
+- Por cada usuario consultado: su nombre de usuario, el porcentaje de compatibilidad y unos conteos para el tooltip (prácticas en común, cuántos de tus intereses respondió, máximo posible). Cada entrada **vence sola** (6 horas si hubo resultado, 1 hora si no tenía checklist accesible).
+- Tu nombre de usuario y una huella numérica de tus respuestas, para saber cuándo hay que recalcular. No permite reconstruir tu checklist.
+- El interruptor «Cargar mis conversaciones» (apagado por defecto).
 
-- Solo el nombre de usuario y el porcentaje calculado, en el almacenamiento local de tu navegador, con vencimiento (hasta 6 horas; 1 hora cuando no hay datos).
-- La opción «Cargar mis conversaciones» de la ventana del ícono (activada o no).
-- **No** guarda los checklists de otras personas.
+**No se guarda:** contraseñas, tokens o cookies, checklists completos de otras personas, mensajes, ni lista de contactos.
 
-## Qué no hace
+## Qué queda solo en memoria
 
-- No envía datos al autor ni a terceros.
-- No incluye analíticas, anuncios, rastreadores ni código remoto.
-- No vende ni comparte información.
+- Al abrir `/@usuario/checklist`, el checklist de esa persona se mantiene en memoria hasta 10 minutos para dibujar las barras por ítem, y se descarta al salir o al cerrar la pestaña.
 
-## Opción «Cargar mis conversaciones»
+## A dónde se conecta
 
-Está **apagada por defecto**. Si la activás, la extensión pide a Mazmo la lista de tus conversaciones (`GET /chat/messengers`) para reconocer a quién corresponde cada chat. Según la documentación de la API, esa consulta marca los últimos mensajes de cada conversación como «recibidos», igual que cuando la página la hace al cargar.
+- Únicamente a `api.mazmo.net`, con pedidos `GET`. Nada se envía a terceros.
+- Con «Cargar mis conversaciones» activado, se pide la lista de conversaciones; según la documentación de la API, eso marca sus últimos mensajes como «recibidos».
 
-## Qué ven los scripts de la página
+## Qué ve Mazmo
 
-Los badges forman parte de la página, así que los scripts del propio sitio pueden leerlos. Si activás el modo debug, la extensión además escribe un diagnóstico en un atributo de `<html>`; por eso está desactivado salvo que lo pidas.
+Mazmo puede notar que usás la extensión por los pedidos que hace a su API y por los badges y barras que agrega a la página. La extensión no oculta eso.
 
-## Borrar los datos
+## Cómo borrar tus datos
 
-Desinstalar la extensión elimina todo lo que guardó.
+Desinstalá la extensión o borrá sus datos desde la página de extensiones de tu navegador. También se descartan solos cuando vencen o cuando cambia tu cuenta o tu checklist.
 
-## Contacto
+## Cambios
 
-Abrí una consulta en <https://github.com/JJVALIANT/mazmo-match/issues>.
+Si esta política cambia, se actualizará este archivo y la versión de la extensión.
