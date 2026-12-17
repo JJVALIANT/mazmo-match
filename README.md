@@ -43,10 +43,10 @@ Se compara ítem por ítem tu checklist con el de la otra persona. Cada ítem pu
 
 | Coincidencia | Color |
 |---|---|
-| 80 % o más | violeta #8800ff |
-| 60 % a 79 % | verde #2f855a |
-| 40 % a 59 % | amarillo #d69e2e |
-| menos de 40 % | gris #4a5568 |
+| 80 % o más | violeta 🟣 |
+| 60 % a 79 % | verde 🟢 |
+| 40 % a 59 % | amarillo 🟡 |
+| menos de 40 % | gris ⚪️ |
 
 Las barras de cada ítem usan los mismos colores. Un ítem sin dato comparable (alguien lo dejó en blanco, o ambos dijeron «nada») no lleva barra.
 
