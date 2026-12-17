@@ -7,12 +7,20 @@ Extensión de navegador que muestra el **porcentaje de compatibilidad de checkli
 - En la vista de checklist, una **barra por ítem** con la coincidencia de ese ítem.
 - Todo se calcula en tu navegador, sin servidores del autor ni analíticas. Ver [PRIVACY.md](PRIVACY.md) y [SECURITY.md](SECURITY.md).
 
-## Instalación (Chrome / Edge)
+## Instalación a lo gaucho (Chrome / Edge / Firefox)
 
-1. Descargá o cloná este repositorio.
-2. Abrí `chrome://extensions` (o `edge://extensions`) y activá el **Modo desarrollador**.
-3. Tocá **Cargar descomprimida** y elegí la carpeta de la extensión.
-4. Entrá a mazmo.net con tu sesión iniciada. Necesitás tener tu propio checklist completado.
+1. Bajá el .zip que corresponda a tu navegador y descomprimilo en una carpeta.
+
+2. 👉 En Firefox (amamos Firefox 😍):
+andá a about:debugging ➡️ Este Firefox ➡️ Cargar complemento temporario
+y buscá los archivos que descomprimiste recién. El que te carga todo es manifest.json.
+
+   👉 En Chrome/Edge:
+entrá a chrome://extensions/ (o edge://extensions/) ➡️ Cargar extensión sin empaquetar y abrí la carpeta que tiene el manifest.json.
+
+3. Entrá a mazmo.net con tu sesión iniciada. Solo necesitás tener tu propio checklist completado.
+
+¡Listo! 😃
 
 Para tener el ícono siempre visible, fijalo desde el menú de extensiones (🧩).
 
@@ -35,10 +43,10 @@ Se compara ítem por ítem tu checklist con el de la otra persona. Cada ítem pu
 
 | Coincidencia | Color |
 |---|---|
-| 80 % o más | violeta |
-| 60 % a 79 % | verde |
-| 40 % a 59 % | amarillo |
-| menos de 40 % | gris |
+| 80 % o más | violeta #8800ff |
+| 60 % a 79 % | verde #2f855a |
+| 40 % a 59 % | amarillo #d69e2e |
+| menos de 40 % | gris #4a5568 |
 
 Las barras de cada ítem usan los mismos colores. Un ítem sin dato comparable (alguien lo dejó en blanco, o ambos dijeron «nada») no lleva barra.
 
